@@ -28,3 +28,18 @@
 - **Proposed action:** Fill with 'No comment'.
 - **Reason:** Standardizes the text field and makes it explicit that no comment was provided.
 
+### File: olist_order_reviews_dataset.csv
+- **Observation:** Text fields (customer_city, customer_state) contain mixed case formatting and leading/trailing whitespace.
+- **Evidence:** df.info()
+- **Why it may matter:** readability
+- **Proposed action (or no action):** Converting customer_city to lowercase and customer_state to uppercase 
+- **Reason:** For consistent grouping.
+
+### File: olist_order_items_dataset.csv
+- **Observation:** The shipping_limit_date is loaded as a text string, and numerical financial fields (price, freight_value) require type verification.
+- **Evidence:** df.info()
+- **Why it may matter:** We can't do date arithmetic or sorting easily if they are strings.
+- **Proposed action (or no action):** Convert shipping_limit_date from string to datetime. Standardize price and freight_value to numeric floats.
+- **Reason:** Standardizing data types enables calculations.
+
+
