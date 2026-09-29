@@ -90,7 +90,7 @@ def process_order_items():
         return
 
     # Convert shipping limit date to datetime
-    df["shipping_limit_date"] = pd.to_datetime(df["shipping_limit_date"])
+    df["shipping_limit_date"] = pd.to_datetime(df["shipping_limit_date"], errors="coerce")
 
     # Ensure price and freight numeric types
     df["price"] = pd.to_numeric(df["price"], errors="coerce")
