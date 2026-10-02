@@ -63,11 +63,14 @@ platformdirs==4.4.0
 prometheus_client==0.26.0
 prompt_toolkit==3.0.52
 psutil==7.2.2
+psycopg==3.2.13
+psycopg-binary==3.2.13
 ptyprocess==0.7.0
 pure_eval==0.2.4
 pycparser==2.23
 Pygments==2.21.0
 python-dateutil==2.9.0.post0
+python-dotenv==1.2.1
 python-json-logger==4.0.0
 pytz==2026.4
 PyYAML==6.0.3
@@ -81,6 +84,7 @@ rpds-py==0.27.1
 Send2Trash==2.1.0
 six==1.17.0
 soupsieve==2.8.4
+SQLAlchemy==2.0.54
 stack-data==0.6.3
 terminado==0.18.1
 tinycss2==1.4.0
