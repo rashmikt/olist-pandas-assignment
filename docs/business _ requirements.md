@@ -15,9 +15,9 @@ Item Sales Value\
 Distinct Orders 
 
 **Metric Definitions:**\
-Month - derived from order date
-Product category - category associated with each sold item
-Item Sales Value - SUM(order_item.price)
+Month - derived from order date\
+Product category - category associated with each sold item\
+Item Sales Value - SUM(order_item.price)\
 Distinct Orders - COUNT(DISTINCT order_id)
 
 **Grain:**\
@@ -40,11 +40,11 @@ Late Orders\
 Late Delivery Rate
 
 **Metric Definitions:**\
-Reporting Period - derived from the relevant order date
-Location / Region - customer_state
-Total Orders - COUNT(DISTINCT order_id)
-Delivered Orders - COUNT(DISTINCT order_id) WHERE order_status = 'delivered'
-Late Orders - order_delivered_customer_date > order_estimated_delivery_date
+Reporting Period - derived from the relevant order date\
+Location / Region - customer_state\
+Total Orders - COUNT(DISTINCT order_id)\
+Delivered Orders - COUNT(DISTINCT order_id) WHERE order_status = 'delivered'\
+Late Orders - order_delivered_customer_date > order_estimated_delivery_date\
 Late Delivery Rate - Late Orders / Delivered Orders
 
 **Grain:**\

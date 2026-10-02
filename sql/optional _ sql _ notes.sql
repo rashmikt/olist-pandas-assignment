@@ -1,0 +1,6 @@
+CREATE DATABASE olist_warehouse;
+
+CREATE SCHEMA raw;
+CREATE SCHEMA clean;
+CREATE SCHEMA staging;
+CREATE SCHEMA curated;
